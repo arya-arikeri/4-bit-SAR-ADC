@@ -1,6 +1,6 @@
 # 4-Bit Successive Approximation Register (SAR) ADC
 
-A hybrid implementation of a 4-bit Successive Approximation Register (SAR) Analog-to-Digital Converter integrating digital logic designed in Verilog HDL with analog circuitry developed in LTspice. The project demonstrates complete mixed-signal ADC operation by combining a Verilog-based SAR Finite State Machine (FSM), analog Sample-and-Hold circuit, Comparator, and R-2R Ladder DAC using Yosys-generated gate-level netlists for seamless integration.
+A hybrid implementation of a 4-bit Successive Approximation Register (SAR) Analog-to-Digital Converter integrating digital logic designed in Verilog HDL with analog circuitry developed in LTspice. The project demonstrates complete mixed-signal ADC operation by combining a Verilog-based SAR Finite State Machine (FSM), analog Sample-and-Hold circuit, Comparator, and R-2R Ladder DAC using Yosys-generated gate-level netlists for integration.
 
 ## Project Overview
 
